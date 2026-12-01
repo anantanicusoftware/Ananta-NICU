@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ananta</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-192.png">
+<meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ananta">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Arial,Helvetica,sans-serif;color:#17324d;background:#fff;text-align:center;padding:16px;box-sizing:border-box}img{width:180px;height:180px}p{font-size:16px}a.btn{display:inline-block;background:#0b6b63;color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:8px}</style></head>
+<body><img src="icon-192.png" alt="Ananta"><p id="m">Opening Ananta...</p><a class="btn" id="go" href="#">Open Ananta</a>
+<script>
+// STEP: replace the text between the quotes with your Apps Script web app link (the one ending in /exec)
+var APP_URL="https://script.google.com/macros/s/AKfycbxzomeTv_kxDgAqVom6V_nhqpNdSH4_6HkHL59CWfSBaLFO0--6sgCFlpmINagb2-qZsQ/exec";
+var m=document.getElementById('m'),g=document.getElementById('go');
+if(APP_URL.indexOf('https://')===0){g.href=APP_URL;setTimeout(function(){location.replace(APP_URL)},600)}
+else{m.textContent='Not set up yet: open index.html and paste your app link in APP_URL.';g.style.display='none'}
+</script></body></html>
